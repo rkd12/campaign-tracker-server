@@ -1,0 +1,19 @@
+{
+  "name": "campaign-execution-tracker",
+  "version": "1.0.0",
+  "description": "Team tracker for campaign sites: execution proof photos, 15-day monitoring visits and PPT reports",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.26.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}
